@@ -4,8 +4,8 @@ MSc Computer Science student at Hamburg University of Technology (TUHH). I build
 
 ### Projects
 
+- **[CloudDesk](https://github.com/hemahost/clouddesk)**: multi-tenant project management backend with role-based access, built with Spring Security and PostgreSQL
 - **[Car Rental Platform](https://github.com/hemahost/car-rental-thesis)**: full-stack booking app with an OpenAI-powered assistant, Stripe payments, OAuth and 2FA (bachelor's thesis)
-- **[CloudDesk](https://mahammad-handamzada.vercel.app/projects/clouddesk)**: multi-tenant project management backend with role-based access, built with Spring Security and PostgreSQL
 
 ### Tech
 
